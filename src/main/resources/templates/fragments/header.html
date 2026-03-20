@@ -1,9 +1,15 @@
-<header class="d-flex justify-content-around align-items-center">
+<header class="d-flex justify-content-around align-items-center"
+        xmlns:th="http://www.thymeleaf.org"
+        xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
     <a class="company-name-link" th:href="@{/retrogames/list-games}">
         <h3 class="company-name">Retro Games</h3>
     </a>
 
-    <a class="link" th:href="@{/retrogames/addGameForm}">
-        <h4>Add Game</h4>
-    </a>
+<!--    <div sec:authorize="hasRole('ADMIN')">-->
+<!--        <a class="link" th:href="@{/retrogames/addGameForm}">-->
+<!--            <h4>Add Game</h4>-->
+<!--        </a>-->
+<!--    </div>-->
+
 </header>
